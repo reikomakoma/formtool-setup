@@ -1,0 +1,11 @@
+{
+  "name": "formtool-setup",
+  "displayName": "フォーム営業ツールの設置案内",
+  "version": "0.1.0",
+  "description": "あなたのClaude Codeが、会話しながら一歩ずつ、あなた名義で借りたサーバーにフォーム営業ツール（管理画面と送信）を設置します。お金・パスワード・鍵の入力はあなたが自分で行い、AIや販売元には渡りません。",
+  "author": {
+    "name": "フォーム営業ツール 導入担当"
+  },
+  "license": "UNLICENSED",
+  "keywords": ["setup", "vps", "japanese"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "formtool-plugins",
+  "description": "フォーム営業ツールを、お客さん自身のサーバーに設置するための案内",
+  "owner": {
+    "name": "フォーム営業ツール 導入担当"
+  },
+  "plugins": [
+    {
+      "name": "formtool-setup",
+      "source": "./plugins/formtool-setup",
+      "description": "あなたのClaude Codeが、会話しながら一歩ずつ、あなた名義のサーバーにフォーム営業ツールを設置します"
+    }
+  ]
+}
